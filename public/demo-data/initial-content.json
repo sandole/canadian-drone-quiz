@@ -1,0 +1,1044 @@
+{
+  "questions": [
+    {
+      "id": "sample_altitude_limits_basic_1",
+      "topic": "altitude_limits",
+      "difficulty": "basic",
+      "question": "What is the maximum altitude for recreational drone operations in Canada?",
+      "choices": [
+        "200 feet AGL",
+        "300 feet AGL",
+        "400 feet AGL",
+        "500 feet AGL"
+      ],
+      "correct": 2,
+      "explanation": "According to CAR 901.40, recreational drones must not exceed 400 feet above ground level (AGL) unless authorized.",
+      "regulation": "CAR 901.40",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_airspace_intermediate_2",
+      "topic": "airspace",
+      "difficulty": "intermediate",
+      "question": "Can you fly a drone in controlled airspace without authorization?",
+      "choices": [
+        "Yes, always",
+        "No, never",
+        "Only during daylight",
+        "Only below 100 feet"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.41 prohibits drone operations in controlled airspace without proper authorization from air traffic control.",
+      "regulation": "CAR 901.41",
+      "sourceChunkId": "chunk_car_901_41_airspace_restrictions_1",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_weather_basic_3",
+      "topic": "weather",
+      "difficulty": "basic",
+      "question": "What is the minimum flight visibility required for drone operations?",
+      "choices": [
+        "1 statute mile",
+        "2 statute miles",
+        "3 statute miles",
+        "5 statute miles"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.42 requires a minimum flight visibility of 3 statute miles for drone operations.",
+      "regulation": "CAR 901.42",
+      "sourceChunkId": "chunk_car_901_42_weather_minimums_2",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_safety_basic_4",
+      "topic": "safety",
+      "difficulty": "basic",
+      "question": "What must a pilot-in-command do before each flight?",
+      "choices": [
+        "Check weather only",
+        "Conduct pre-flight inspection",
+        "File flight plan",
+        "Contact ATC"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.43 requires the pilot-in-command to conduct a pre-flight inspection to ensure safe operation.",
+      "regulation": "CAR 901.43",
+      "sourceChunkId": "chunk_car_901_43_safety_requirements_3",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_equipment_intermediate_5",
+      "topic": "equipment",
+      "difficulty": "intermediate",
+      "question": "What lighting requirement applies to night drone operations?",
+      "choices": [
+        "No lights required",
+        "Any visible light",
+        "Lights visible from 1 mile",
+        "Lights visible from 3 miles"
+      ],
+      "correct": 3,
+      "explanation": "CAR 901.44 requires lights visible from at least 3 statute miles during night operations.",
+      "regulation": "CAR 901.44",
+      "sourceChunkId": "chunk_car_901_44_equipment_requirements_4",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_registration_basic_6",
+      "topic": "registration",
+      "difficulty": "basic",
+      "question": "At what weight must a drone be registered with Transport Canada?",
+      "choices": [
+        "Over 100 grams",
+        "Over 250 grams",
+        "Over 500 grams",
+        "Over 1 kg"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.45 requires registration for drones exceeding 250 grams maximum take-off weight.",
+      "regulation": "CAR 901.45",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_pilot_certification_intermediate_7",
+      "topic": "pilot_certification",
+      "difficulty": "intermediate",
+      "question": "What certification is required to act as pilot-in-command?",
+      "choices": [
+        "No certification needed",
+        "Valid pilot certificate",
+        "Driver's license",
+        "Age verification only"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.46 requires a valid pilot certificate appropriate for the category of operation being conducted.",
+      "regulation": "CAR 901.46",
+      "sourceChunkId": "chunk_car_901_46_pilot_certification_6",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_operations_advanced_8",
+      "topic": "operations",
+      "difficulty": "advanced",
+      "question": "What is the minimum distance from persons not associated with the operation?",
+      "choices": [
+        "50 feet",
+        "75 feet",
+        "100 feet",
+        "150 feet"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.47 prohibits operations over or within 100 feet of persons not associated with the operation.",
+      "regulation": "CAR 901.47",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_operations_advanced_9",
+      "topic": "operations",
+      "difficulty": "advanced",
+      "question": "What additional requirements apply to commercial drone operations?",
+      "choices": [
+        "No additional requirements",
+        "Safety management system",
+        "Insurance only",
+        "Special markings only"
+      ],
+      "correct": 1,
+      "explanation": "CAR 902.01 requires commercial operations to comply with safety management system requirements.",
+      "regulation": "CAR 902.01",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_safety_intermediate_10",
+      "topic": "safety",
+      "difficulty": "intermediate",
+      "question": "What should a pilot do if communication is lost with the drone?",
+      "choices": [
+        "Continue flying",
+        "Land immediately",
+        "Implement lost link procedures",
+        "Contact manufacturer"
+      ],
+      "correct": 2,
+      "explanation": "CAR 902.02 requires pilots to implement emergency procedures including lost link procedures.",
+      "regulation": "CAR 902.02",
+      "sourceChunkId": "chunk_car_901_43_safety_requirements_3",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.95,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_altitude_limits_basic_var_1",
+      "topic": "altitude_limits",
+      "difficulty": "basic",
+      "question": "In what circumstances can a drone exceed 400 feet AGL?",
+      "choices": [
+        "200 feet AGL",
+        "300 feet AGL",
+        "400 feet AGL",
+        "500 feet AGL"
+      ],
+      "correct": 2,
+      "explanation": "According to CAR 901.40, recreational drones must not exceed 400 feet above ground level (AGL) unless authorized. This question tests understanding of altitude_limits regulations.",
+      "regulation": "CAR 901.40",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_altitude_limits_intermediate_var_2",
+      "topic": "altitude_limits",
+      "difficulty": "intermediate",
+      "question": "What does AGL stand for in drone altitude regulations?",
+      "choices": [
+        "200 feet AGL",
+        "300 feet AGL",
+        "400 feet AGL",
+        "500 feet AGL"
+      ],
+      "correct": 2,
+      "explanation": "According to CAR 901.40, recreational drones must not exceed 400 feet above ground level (AGL) unless authorized. This question tests understanding of altitude_limits regulations.",
+      "regulation": "CAR 901.40",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_altitude_limits_advanced_var_3",
+      "topic": "altitude_limits",
+      "difficulty": "advanced",
+      "question": "Who can authorize drone operations above 400 feet?",
+      "choices": [
+        "200 feet AGL",
+        "300 feet AGL",
+        "400 feet AGL",
+        "500 feet AGL"
+      ],
+      "correct": 2,
+      "explanation": "According to CAR 901.40, recreational drones must not exceed 400 feet above ground level (AGL) unless authorized. This question tests understanding of altitude_limits regulations.",
+      "regulation": "CAR 901.40",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.192Z",
+        "lastValidated": "2025-09-01T23:49:23.192Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_airspace_basic_var_1",
+      "topic": "airspace",
+      "difficulty": "basic",
+      "question": "What types of airspace require ATC authorization?",
+      "choices": [
+        "Yes, always",
+        "No, never",
+        "Only during daylight",
+        "Only below 100 feet"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.41 prohibits drone operations in controlled airspace without proper authorization from air traffic control. This question tests understanding of airspace regulations.",
+      "regulation": "CAR 901.41",
+      "sourceChunkId": "chunk_car_901_41_airspace_restrictions_1",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_airspace_intermediate_var_2",
+      "topic": "airspace",
+      "difficulty": "intermediate",
+      "question": "Where can you find information about controlled airspace?",
+      "choices": [
+        "Yes, always",
+        "No, never",
+        "Only during daylight",
+        "Only below 100 feet"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.41 prohibits drone operations in controlled airspace without proper authorization from air traffic control. This question tests understanding of airspace regulations.",
+      "regulation": "CAR 901.41",
+      "sourceChunkId": "chunk_car_901_41_airspace_restrictions_1",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_airspace_advanced_var_3",
+      "topic": "airspace",
+      "difficulty": "advanced",
+      "question": "What is required for operations in Class C airspace?",
+      "choices": [
+        "Yes, always",
+        "No, never",
+        "Only during daylight",
+        "Only below 100 feet"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.41 prohibits drone operations in controlled airspace without proper authorization from air traffic control. This question tests understanding of airspace regulations.",
+      "regulation": "CAR 901.41",
+      "sourceChunkId": "chunk_car_901_41_airspace_restrictions_1",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_weather_basic_var_1",
+      "topic": "weather",
+      "difficulty": "basic",
+      "question": "Can drones operate in clouds?",
+      "choices": [
+        "1 statute mile",
+        "2 statute miles",
+        "3 statute miles",
+        "5 statute miles"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.42 requires a minimum flight visibility of 3 statute miles for drone operations. This question tests understanding of weather regulations.",
+      "regulation": "CAR 901.42",
+      "sourceChunkId": "chunk_car_901_42_weather_minimums_2",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_weather_intermediate_var_2",
+      "topic": "weather",
+      "difficulty": "intermediate",
+      "question": "What weather conditions prohibit drone operations?",
+      "choices": [
+        "1 statute mile",
+        "2 statute miles",
+        "3 statute miles",
+        "5 statute miles"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.42 requires a minimum flight visibility of 3 statute miles for drone operations. This question tests understanding of weather regulations.",
+      "regulation": "CAR 901.42",
+      "sourceChunkId": "chunk_car_901_42_weather_minimums_2",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_weather_advanced_var_3",
+      "topic": "weather",
+      "difficulty": "advanced",
+      "question": "Who determines if weather is suitable for drone operations?",
+      "choices": [
+        "1 statute mile",
+        "2 statute miles",
+        "3 statute miles",
+        "5 statute miles"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.42 requires a minimum flight visibility of 3 statute miles for drone operations. This question tests understanding of weather regulations.",
+      "regulation": "CAR 901.42",
+      "sourceChunkId": "chunk_car_901_42_weather_minimums_2",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_safety_basic_var_1",
+      "topic": "safety",
+      "difficulty": "basic",
+      "question": "What items should be checked during pre-flight inspection?",
+      "choices": [
+        "Check weather only",
+        "Conduct pre-flight inspection",
+        "File flight plan",
+        "Contact ATC"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.43 requires the pilot-in-command to conduct a pre-flight inspection to ensure safe operation. This question tests understanding of safety regulations.",
+      "regulation": "CAR 901.43",
+      "sourceChunkId": "chunk_car_901_43_safety_requirements_3",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_safety_intermediate_var_2",
+      "topic": "safety",
+      "difficulty": "intermediate",
+      "question": "When should emergency procedures be reviewed?",
+      "choices": [
+        "Check weather only",
+        "Conduct pre-flight inspection",
+        "File flight plan",
+        "Contact ATC"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.43 requires the pilot-in-command to conduct a pre-flight inspection to ensure safe operation. This question tests understanding of safety regulations.",
+      "regulation": "CAR 901.43",
+      "sourceChunkId": "chunk_car_901_43_safety_requirements_3",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_safety_advanced_var_3",
+      "topic": "safety",
+      "difficulty": "advanced",
+      "question": "What constitutes a safe operating condition?",
+      "choices": [
+        "Check weather only",
+        "Conduct pre-flight inspection",
+        "File flight plan",
+        "Contact ATC"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.43 requires the pilot-in-command to conduct a pre-flight inspection to ensure safe operation. This question tests understanding of safety regulations.",
+      "regulation": "CAR 901.43",
+      "sourceChunkId": "chunk_car_901_43_safety_requirements_3",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_equipment_basic_var_1",
+      "topic": "equipment",
+      "difficulty": "basic",
+      "question": "What markings are required on registered drones?",
+      "choices": [
+        "No lights required",
+        "Any visible light",
+        "Lights visible from 1 mile",
+        "Lights visible from 3 miles"
+      ],
+      "correct": 3,
+      "explanation": "CAR 901.44 requires lights visible from at least 3 statute miles during night operations. This question tests understanding of equipment regulations.",
+      "regulation": "CAR 901.44",
+      "sourceChunkId": "chunk_car_901_44_equipment_requirements_4",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_equipment_intermediate_var_2",
+      "topic": "equipment",
+      "difficulty": "intermediate",
+      "question": "Where should the registration number be displayed?",
+      "choices": [
+        "No lights required",
+        "Any visible light",
+        "Lights visible from 1 mile",
+        "Lights visible from 3 miles"
+      ],
+      "correct": 3,
+      "explanation": "CAR 901.44 requires lights visible from at least 3 statute miles during night operations. This question tests understanding of equipment regulations.",
+      "regulation": "CAR 901.44",
+      "sourceChunkId": "chunk_car_901_44_equipment_requirements_4",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_equipment_advanced_var_3",
+      "topic": "equipment",
+      "difficulty": "advanced",
+      "question": "What equipment is mandatory for night operations?",
+      "choices": [
+        "No lights required",
+        "Any visible light",
+        "Lights visible from 1 mile",
+        "Lights visible from 3 miles"
+      ],
+      "correct": 3,
+      "explanation": "CAR 901.44 requires lights visible from at least 3 statute miles during night operations. This question tests understanding of equipment regulations.",
+      "regulation": "CAR 901.44",
+      "sourceChunkId": "chunk_car_901_44_equipment_requirements_4",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_registration_basic_var_1",
+      "topic": "registration",
+      "difficulty": "basic",
+      "question": "How do you register a drone with Transport Canada?",
+      "choices": [
+        "Over 100 grams",
+        "Over 250 grams",
+        "Over 500 grams",
+        "Over 1 kg"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.45 requires registration for drones exceeding 250 grams maximum take-off weight. This question tests understanding of registration regulations.",
+      "regulation": "CAR 901.45",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_registration_intermediate_var_2",
+      "topic": "registration",
+      "difficulty": "intermediate",
+      "question": "What information is required for drone registration?",
+      "choices": [
+        "Over 100 grams",
+        "Over 250 grams",
+        "Over 500 grams",
+        "Over 1 kg"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.45 requires registration for drones exceeding 250 grams maximum take-off weight. This question tests understanding of registration regulations.",
+      "regulation": "CAR 901.45",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_registration_advanced_var_3",
+      "topic": "registration",
+      "difficulty": "advanced",
+      "question": "How long is a drone registration valid?",
+      "choices": [
+        "Over 100 grams",
+        "Over 250 grams",
+        "Over 500 grams",
+        "Over 1 kg"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.45 requires registration for drones exceeding 250 grams maximum take-off weight. This question tests understanding of registration regulations.",
+      "regulation": "CAR 901.45",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_pilot_certification_basic_var_1",
+      "topic": "pilot_certification",
+      "difficulty": "basic",
+      "question": "What is the difference between basic and advanced pilot certificates?",
+      "choices": [
+        "No certification needed",
+        "Valid pilot certificate",
+        "Driver's license",
+        "Age verification only"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.46 requires a valid pilot certificate appropriate for the category of operation being conducted. This question tests understanding of pilot_certification regulations.",
+      "regulation": "CAR 901.46",
+      "sourceChunkId": "chunk_car_901_46_pilot_certification_6",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_pilot_certification_intermediate_var_2",
+      "topic": "pilot_certification",
+      "difficulty": "intermediate",
+      "question": "How do you obtain a drone pilot certificate?",
+      "choices": [
+        "No certification needed",
+        "Valid pilot certificate",
+        "Driver's license",
+        "Age verification only"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.46 requires a valid pilot certificate appropriate for the category of operation being conducted. This question tests understanding of pilot_certification regulations.",
+      "regulation": "CAR 901.46",
+      "sourceChunkId": "chunk_car_901_46_pilot_certification_6",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_pilot_certification_advanced_var_3",
+      "topic": "pilot_certification",
+      "difficulty": "advanced",
+      "question": "What training is required for pilot certification?",
+      "choices": [
+        "No certification needed",
+        "Valid pilot certificate",
+        "Driver's license",
+        "Age verification only"
+      ],
+      "correct": 1,
+      "explanation": "CAR 901.46 requires a valid pilot certificate appropriate for the category of operation being conducted. This question tests understanding of pilot_certification regulations.",
+      "regulation": "CAR 901.46",
+      "sourceChunkId": "chunk_car_901_46_pilot_certification_6",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_operations_basic_var_1",
+      "topic": "operations",
+      "difficulty": "basic",
+      "question": "What constitutes a commercial drone operation?",
+      "choices": [
+        "50 feet",
+        "75 feet",
+        "100 feet",
+        "150 feet"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.47 prohibits operations over or within 100 feet of persons not associated with the operation. This question tests understanding of operations regulations.",
+      "regulation": "CAR 901.47",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_operations_intermediate_var_2",
+      "topic": "operations",
+      "difficulty": "intermediate",
+      "question": "When are take-off and landing procedures exempt from distance requirements?",
+      "choices": [
+        "50 feet",
+        "75 feet",
+        "100 feet",
+        "150 feet"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.47 prohibits operations over or within 100 feet of persons not associated with the operation. This question tests understanding of operations regulations.",
+      "regulation": "CAR 901.47",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    },
+    {
+      "id": "sample_operations_advanced_var_3",
+      "topic": "operations",
+      "difficulty": "advanced",
+      "question": "What documentation is required for commercial operations?",
+      "choices": [
+        "50 feet",
+        "75 feet",
+        "100 feet",
+        "150 feet"
+      ],
+      "correct": 2,
+      "explanation": "CAR 901.47 prohibits operations over or within 100 feet of persons not associated with the operation. This question tests understanding of operations regulations.",
+      "regulation": "CAR 901.47",
+      "sourceChunkId": "chunk_car_901_40_altitude_limits_0",
+      "metadata": {
+        "createdAt": "2025-09-01T23:49:23.193Z",
+        "lastValidated": "2025-09-01T23:49:23.193Z",
+        "accuracyScore": 0.9,
+        "usageCount": 0,
+        "userFeedback": []
+      }
+    }
+  ],
+  "contentChunks": [
+    {
+      "id": "chunk_car_901_40_altitude_limits_0",
+      "content": "CAR 901.40 Altitude Limits No person shall operate a remotely piloted aircraft system at an altitude greater than 400 feet AGL, except in accordance with a special flight operations certificate or in controlled airspace with air traffic control authorization. This altitude limit ensures safe separation from manned aircraft operations and maintains the integrity of the national airspace system.\n\n",
+      "regulation": "CAR 901.40 Altitude Limits",
+      "topic": "altitude_limits",
+      "difficulty": "intermediate",
+      "keywords": [
+        "altitude",
+        "aircraft",
+        "system",
+        "operations",
+        "airspace",
+        "limits",
+        "operate",
+        "remotely"
+      ],
+      "sourcePage": 1,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.164Z",
+        "wordCount": 59,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_41_airspace_restrictions_1",
+      "content": "CAR 901.41 Airspace Restrictions No person shall operate a remotely piloted aircraft system in controlled airspace unless authorized by air traffic control or in accordance with a special flight operations certificate. Controlled airspace includes Class B, C, D, and E airspace as defined in the Designated Airspace Handbook.\n\n",
+      "regulation": "CAR 901.41 Airspace Restrictions",
+      "topic": "airspace",
+      "difficulty": "intermediate",
+      "keywords": [
+        "airspace",
+        "controlled",
+        "restrictions",
+        "operate",
+        "remotely",
+        "piloted",
+        "aircraft",
+        "system"
+      ],
+      "sourcePage": 2,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.164Z",
+        "wordCount": 49,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_42_weather_minimums_2",
+      "content": "CAR 901.42 Weather Minimums No person shall operate a remotely piloted aircraft system unless the flight visibility is at least 3 statute miles and the aircraft can be operated clear of clouds. Operations in reduced visibility conditions require special authorization and enhanced safety procedures.\n\n",
+      "regulation": "CAR 901.42 Weather Minimums",
+      "topic": "weather",
+      "difficulty": "intermediate",
+      "keywords": [
+        "aircraft",
+        "visibility",
+        "weather",
+        "minimums",
+        "operate",
+        "remotely",
+        "piloted",
+        "system"
+      ],
+      "sourcePage": 3,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.164Z",
+        "wordCount": 45,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_43_safety_requirements_3",
+      "content": "CAR 901.43 Safety Requirements The pilot-in-command of a remotely piloted aircraft system shall conduct a pre-flight inspection to ensure the aircraft is in a condition for safe operation. This includes checking battery levels, control systems, communication links, and emergency procedures.\n\n",
+      "regulation": "CAR 901.43 Safety Requirements",
+      "topic": "safety",
+      "difficulty": "basic",
+      "keywords": [
+        "aircraft",
+        "safety",
+        "requirements",
+        "pilot",
+        "command",
+        "remotely",
+        "piloted",
+        "system"
+      ],
+      "sourcePage": 4,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.164Z",
+        "wordCount": 41,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_44_equipment_requirements_4",
+      "content": "CAR 901.44 Equipment Requirements Every remotely piloted aircraft system shall be equipped with lights that are visible from a distance of at least 3 statute miles during night operations. The aircraft must also have appropriate markings for identification and registration purposes.\n\n",
+      "regulation": "CAR 901.44 Equipment Requirements",
+      "topic": "equipment",
+      "difficulty": "basic",
+      "keywords": [
+        "aircraft",
+        "equipment",
+        "requirements",
+        "every",
+        "remotely",
+        "piloted",
+        "system",
+        "equipped"
+      ],
+      "sourcePage": 5,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.164Z",
+        "wordCount": 42,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_45_registration_and_marking_5",
+      "content": "CAR 901.45 Registration and Marking Every remotely piloted aircraft system with a maximum take-off weight exceeding 250 grams shall be registered with Transport Canada and marked with the registration number in a clearly visible location on the aircraft.\n\n",
+      "regulation": "CAR 901.45 Registration and Marking",
+      "topic": "equipment",
+      "difficulty": "basic",
+      "keywords": [
+        "registration",
+        "aircraft",
+        "marking",
+        "every",
+        "remotely",
+        "piloted",
+        "system",
+        "maximum"
+      ],
+      "sourcePage": 6,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.165Z",
+        "wordCount": 39,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_46_pilot_certification_6",
+      "content": "CAR 901.46 Pilot Certification No person shall act as pilot-in-command of a remotely piloted aircraft system unless they hold a valid pilot certificate for the category of operation being conducted. Basic operations require a basic pilot certificate, while advanced operations require an advanced pilot certificate.\n\n",
+      "regulation": "CAR 901.46 Pilot Certification",
+      "topic": "pilot_certification",
+      "difficulty": "advanced",
+      "keywords": [
+        "pilot",
+        "certificate",
+        "basic",
+        "operations",
+        "require",
+        "advanced",
+        "certification",
+        "command"
+      ],
+      "sourcePage": 7,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.165Z",
+        "wordCount": 46,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_901_47_operational_limitations_7",
+      "content": "CAR 901.47 Operational Limitations No person shall operate a remotely piloted aircraft system over or within 100 feet of any person, vessel, vehicle, or structure that is not associated with the operation, except during take-off and landing procedures conducted in accordance with manufacturer specifications.\n\n",
+      "regulation": "CAR 901.47 Operational Limitations",
+      "topic": "altitude_limits",
+      "difficulty": "intermediate",
+      "keywords": [
+        "operational",
+        "limitations",
+        "operate",
+        "remotely",
+        "piloted",
+        "aircraft",
+        "system",
+        "over"
+      ],
+      "sourcePage": 8,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.165Z",
+        "wordCount": 45,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_902_01_commercial_operations_8",
+      "content": "CAR 902.01 Commercial Operations Commercial operations of remotely piloted aircraft systems require compliance with additional safety management system requirements, including risk assessment procedures, operational documentation, and crew training programs.\n\n",
+      "regulation": "CAR 902.01 Commercial Operations",
+      "topic": "safety",
+      "difficulty": "advanced",
+      "keywords": [
+        "commercial",
+        "operations",
+        "remotely",
+        "piloted",
+        "aircraft",
+        "systems",
+        "require",
+        "compliance"
+      ],
+      "sourcePage": 9,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.165Z",
+        "wordCount": 30,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    },
+    {
+      "id": "chunk_car_902_02_emergency_procedures_9",
+      "content": "CAR 902.02 Emergency Procedures The pilot-in-command shall be prepared to implement emergency procedures including immediate landing, lost link procedures, and coordination with air traffic control in case of system failures or safety hazards.\n\n",
+      "regulation": "CAR 902.02 Emergency Procedures",
+      "topic": "airspace",
+      "difficulty": "basic",
+      "keywords": [
+        "procedures",
+        "emergency",
+        "pilot",
+        "command",
+        "prepared",
+        "implement",
+        "including",
+        "immediate"
+      ],
+      "sourcePage": 10,
+      "metadata": {
+        "processedAt": "2025-09-01T23:49:19.165Z",
+        "wordCount": 34,
+        "qualityScore": 0.9,
+        "questionCount": 0
+      }
+    }
+  ],
+  "metadata": {
+    "lastCleanup": "2025-09-01T23:49:23.197Z",
+    "totalSize": 30031,
+    "itemCounts": {
+      "questions": 34,
+      "contentChunks": 10,
+      "quizSessions": 0
+    },
+    "version": "1.0.0",
+    "schemaVersion": 2
+  },
+  "exportDate": "2025-09-01T23:49:23.203Z",
+  "instructions": {
+    "usage": "This data can be imported into the browser localStorage for demo purposes",
+    "loadScript": "Use the loadDemoData() function in the browser console"
+  }
+}

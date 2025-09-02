@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Demo Data Loader</title>
+</head>
+<body>
+    <h1>Canadian Drone Quiz - Demo Data</h1>
+    <p>This data was generated for demo purposes.</p>
+    <button onclick="loadDemoData()">Load Demo Data into localStorage</button>
+    <div id="status"></div>
+    
+    <script>
+        async function loadDemoData() {
+            try {
+                const response = await fetch('./initial-content.json');
+                const data = await response.json();
+                
+                // Load into localStorage
+                localStorage.setItem('drone_quiz_questions', JSON.stringify(data.questions));
+                localStorage.setItem('drone_quiz_content_chunks', JSON.stringify(data.contentChunks));
+                localStorage.setItem('drone_quiz_storage_metadata', JSON.stringify(data.metadata));
+                
+                document.getElementById('status').innerHTML = 
+                    '<p style="color: green;">✅ Demo data loaded successfully!</p>' +
+                    '<p>Questions: ' + data.questions.length + '</p>' +
+                    '<p>Content Chunks: ' + data.contentChunks.length + '</p>';
+                    
+                console.log('Demo data loaded:', data);
+            } catch (error) {
+                document.getElementById('status').innerHTML = 
+                    '<p style="color: red;">❌ Error loading demo data: ' + error.message + '</p>';
+                console.error('Error loading demo data:', error);
+            }
+        }
+    </script>
+</body>
+</html>
